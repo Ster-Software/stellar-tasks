@@ -1,0 +1,36 @@
+{
+  "name": "tasks",
+  "displayName": "Taken",
+  "version": "0.1.0",
+  "description": "Een lokaal taken- en bugbord per project, met subtaken, reacties en MCP-tools voor agents.",
+  "icon": "CircleCheck",
+  "main": "main.mjs",
+  "mcp": "mcp.mjs",
+  "engines": {
+    "stellar": ">=2.0.0"
+  },
+  "permissions": [
+    "files",
+    "processes",
+    "network"
+  ],
+  "activityBar": {
+    "title": "Taken"
+  },
+  "panels": [
+    {
+      "id": "board",
+      "title": "Taken",
+      "icon": "CircleCheck"
+    }
+  ],
+  "commands": [
+    {
+      "id": "tasks.open",
+      "title": "Taken: bord openen",
+      "icon": "CircleCheck"
+    }
+  ],
+  "publisher": "ster-software",
+  "repository": "Ster-Software/stellar-tasks"
+}
